@@ -19,6 +19,8 @@ clinic booking case there is a separate repo:
 **Live demo:** [elsayedelmandoh-service-provider-assistant-demo.static.hf.space](https://elsayedelmandoh-service-provider-assistant-demo.static.hf.space/)
 — the real handler running in your browser, with SQLite in WebAssembly. No WhatsApp number and no signup.
 
+Hugging Face: [service-provider-assistant-demo](https://huggingface.co/spaces/elsayedelmandoh/service-provider-assistant-demo) - the Space behind the demo.
+
 ![The bot collecting a visit request](docs/images/demo-booking.png)
 
 ![The two phones side by side: the five questions answered in Arabic, and the finished request arriving on the provider's phone](docs/images/service-provider-assistant-card.png)
